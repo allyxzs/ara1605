@@ -1,0 +1,6 @@
+{
+  "acid_volume_ml": 25,
+  "acid_molarity": 0.1,
+  "base_molarity": 0.1,
+  "ka": 1.8e-05
+}
